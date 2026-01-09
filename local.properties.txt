@@ -1,0 +1,2 @@
+sdk.dir=C:/Users/Panhapich/AppData/Local/Android/Sdk
+MAPS_API_KEY=AIzaSyDummyKey12345
